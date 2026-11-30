@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this versioned research note."
+title: "Mutual Green energies on concentric circles: answers to three questions of Dubinin"
+type: manuscript
+version: "0.1"
+date-released: 2026-11-30
+authors:
+  - given-names: Jingkun
+    family-names: Zhang
+    orcid: "https://orcid.org/0009-0002-5055-2527"
+repository-code: "https://github.com/kiritozjk/annulus-mutual-energy"
+abstract: "AI research collaborators: Astra/Codex and ChatGPT (OpenAI), with substantive mathematical and writing contributions. Not peer reviewed."
